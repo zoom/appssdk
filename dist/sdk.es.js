@@ -1,4 +1,4 @@
-/* Zoom Apps SDK v0.16.43  */
+/* Zoom Apps SDK v0.16.44  */
 /**
  * Copyright (c) 2026 Zoom Video Communications, Inc.
  * 
@@ -21,7 +21,7 @@
  * SOFTWARE.
  */
 
-var version = "0.16.43";
+var version = "0.16.44";
 
 var extendStatics = function(d, b) {
     extendStatics = Object.setPrototypeOf ||
